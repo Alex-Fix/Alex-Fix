@@ -6,13 +6,13 @@
 </p>
 
 <p align="center">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-.NET-512BD4?logo=dotnet&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Angular-3178C6?logo=typescript&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-homelab-326CE5?logo=kubernetes&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <a href="https://www.linkedin.com/in/alex-papish"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alex%20Papish-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="https://morph.alexfix.dev"><img alt="Morph" src="https://img.shields.io/badge/Open-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/Alex-Fix/drift/releases"><img alt="drift" src="https://img.shields.io/badge/Get-drift-7c3aed?logo=googlechromecast&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <img alt="Stack: C#, .NET, TypeScript, Angular, Python, Docker, Kubernetes, PostgreSQL" src="https://skillicons.dev/icons?i=cs,dotnet,ts,angular,python,docker,kubernetes,postgres&perline=8">
 </p>
 
 <p align="center">
@@ -41,12 +41,14 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/morph">🔁 Morph</a></h3>
       A browser toolbox: convert, edit and inspect files <b>on your own device</b>. Nothing you open is uploaded. Installable, works offline, 30+ tools (PDF, images, audio and video, spreadsheets, SQLite, subtitles, OCR and more).<br><br>
-      <a href="https://morph.alexfix.dev">Live site</a> · Angular · .NET
+      <a href="https://morph.alexfix.dev">Live site</a> · Angular · .NET<br><br>
+      <a href="https://morph.alexfix.dev"><img alt="Morph: the tool list" src="assets/morph.png" width="100%"></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/drift">📺 drift</a></h3>
       Send the video you're watching in your browser to your AirPlay TV, Chromecast or Android TV. Chromium extension plus a small local host app; macOS, Windows and Linux.<br><br>
-      TypeScript · Python · MIT
+      TypeScript · Python · MIT<br><br>
+      <a href="https://github.com/Alex-Fix/drift"><img alt="drift's popup: pick a TV and a video on the page, then Send to TV" src="https://raw.githubusercontent.com/Alex-Fix/drift/main/docs/store/screenshot-1-send.png" width="100%"></a>
     </td>
   </tr>
   <tr>
@@ -62,6 +64,21 @@
     </td>
   </tr>
 </table>
+
+## 🛰️ Recently shipped
+
+<!-- shipped:start -->
+- **morph** · [Web image: the app shows the version of the release tag](https://github.com/Alex-Fix/morph/pull/183) · 2026-12-21
+- **morph** · [PDF: fill form fields and save, optionally flattened](https://github.com/Alex-Fix/morph/pull/180) · 2026-12-21
+- **morph** · [Crypto helpers: TOTP one-time code generator tab](https://github.com/Alex-Fix/morph/pull/179) · 2026-12-21
+- **morph** · [Spreadsheet tool: read xlsx and ods, export CSV and JSON, make xlsx from CSV](https://github.com/Alex-Fix/morph/pull/178) · 2026-12-21
+- **morph** · [Subtitles tool: convert SRT, VTT and ASS, shift and stretch timing](https://github.com/Alex-Fix/morph/pull/177) · 2026-12-21
+- **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
+- **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
+- **drift** · [Mirroring to Android TV / Chromecast (live HLS relay)](https://github.com/Alex-Fix/drift/pull/29) · 2026-12-18
+<!-- shipped:end -->
+
+<sub>Updated every day from the merged pull requests of Morph and drift.</sub>
 
 ## 🧩 More
 
