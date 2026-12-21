@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alex-papish"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alex%20Papish-0A66C2?logo=linkedin&logoColor=white"></a>
   <a href="https://morph.alexfix.dev"><img alt="Morph" src="https://img.shields.io/badge/Open-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
-  <a href="https://github.com/Alex-Fix/drift/releases"><img alt="drift" src="https://img.shields.io/badge/Get-drift-7c3aed?logo=googlechromecast&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/drift/oggklijkemjdmchnglnfodcbicpjcmdn"><img alt="drift on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-drift-4285F4?logo=googlechrome&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/drift">📺 drift</a></h3>
       Send the video you're watching in your browser to your AirPlay TV, Chromecast or Android TV. Chromium extension plus a small local host app; macOS, Windows and Linux.<br><br>
-      TypeScript · Python · MIT<br><br>
+      <a href="https://chromewebstore.google.com/detail/drift/oggklijkemjdmchnglnfodcbicpjcmdn">Get it from the Chrome Web Store</a> · TypeScript · Python · MIT<br><br>
       <a href="https://github.com/Alex-Fix/drift"><img alt="drift's popup: pick a TV and a video on the page, then Send to TV" src="https://raw.githubusercontent.com/Alex-Fix/drift/main/docs/store/screenshot-1-send.png" width="100%"></a>
     </td>
   </tr>
