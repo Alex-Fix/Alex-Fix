@@ -55,7 +55,8 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/cipheroom">🔐 Cipheroom</a></h3>
       Self-hosted, open-source video calls that your own server can't watch. End-to-end encrypted in the browser, runs at home with no public IP. Early development.<br><br>
-      TypeScript · AGPL-3.0
+      TypeScript · AGPL-3.0<br><br>
+      <a href="https://github.com/Alex-Fix/cipheroom"><img alt="Cipheroom logo" src="assets/cipheroom.svg" width="120"></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/linq-to-rest">🔗 linq-to-rest</a></h3>
