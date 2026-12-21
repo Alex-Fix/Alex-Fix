@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img alt="Stack: C#, .NET, TypeScript, Angular, Python, Docker, Kubernetes, PostgreSQL" src="https://skillicons.dev/icons?i=cs,dotnet,ts,angular,python,docker,kubernetes,postgres&perline=8">
+  <img alt="Stack: C#, .NET, JavaScript, TypeScript, PHP, C, C++, HTML, CSS, Angular, Vue, Bootstrap, jQuery, Git, MySQL, MongoDB, PostgreSQL, Azure, AWS, Docker, Kubernetes, Python" src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,php,c,cpp,html,css,angular,vue,bootstrap,jquery,git,mysql,mongodb,postgres,azure,aws,docker,kubernetes,python&perline=11">
 </p>
 
 <p align="center">
@@ -84,6 +84,15 @@
 ## 🧩 More
 
 - [**puzzle-solver**](https://github.com/Alex-Fix/puzzle-solver): a modular .NET console app and library that solves puzzles with several algorithms (C#, MIT).
+
+## 🧠 Skills
+
+- **Foundations:** computer logic, electronics and circuitry, mathematics and physics
+- **Languages:** C#, JavaScript, TypeScript, PHP, C/C++, Assembly, VHDL
+- **.NET:** ASP.NET Core, ASP.NET MVC, Entity Framework (and Core), WPF, WinForms, Xamarin, MAUI, microservices
+- **Web:** Angular, AngularJS, Vue.js, Material, Bootstrap, jQuery, HTML5/CSS3
+- **Data and cloud:** MSSQL, MySQL, MongoDB, Microsoft Azure, AWS, Docker, Kubernetes, Git
+- **Spoken:** Ukrainian (native), English (upper intermediate)
 
 ## 🛠️ What I like working on
 
