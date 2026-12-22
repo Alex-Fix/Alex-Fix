@@ -69,14 +69,14 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [Web image: the app shows the version of the release tag](https://github.com/Alex-Fix/morph/pull/183) · 2026-12-21
-- **morph** · [PDF: fill form fields and save, optionally flattened](https://github.com/Alex-Fix/morph/pull/180) · 2026-12-21
-- **morph** · [Crypto helpers: TOTP one-time code generator tab](https://github.com/Alex-Fix/morph/pull/179) · 2026-12-21
-- **morph** · [Spreadsheet tool: read xlsx and ods, export CSV and JSON, make xlsx from CSV](https://github.com/Alex-Fix/morph/pull/178) · 2026-12-21
-- **morph** · [Subtitles tool: convert SRT, VTT and ASS, shift and stretch timing](https://github.com/Alex-Fix/morph/pull/177) · 2026-12-21
+- **morph** · [Extension: put the result back into the page field](https://github.com/Alex-Fix/morph/pull/211) · 2026-12-22
+- **morph** · [Extension: screenshot or region capture to image tools](https://github.com/Alex-Fix/morph/pull/210) · 2026-12-22
+- **morph** · [Fix the logo halo on dark themes](https://github.com/Alex-Fix/morph/pull/209) · 2026-12-22
+- **morph** · [Add the ui-reviewer subagent](https://github.com/Alex-Fix/morph/pull/192) · 2026-12-22
+- **morph** · [Extension: dev build for a LAN dev site, zip packaging and CI artifacts](https://github.com/Alex-Fix/morph/pull/191) · 2026-12-22
+- **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
-- **drift** · [Mirroring to Android TV / Chromecast (live HLS relay)](https://github.com/Alex-Fix/drift/pull/29) · 2026-12-18
 <!-- shipped:end -->
 
 <sub>Updated every day from the merged pull requests of Morph and drift.</sub>
