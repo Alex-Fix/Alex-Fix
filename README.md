@@ -69,11 +69,11 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [Extension: put the result back into the page field](https://github.com/Alex-Fix/morph/pull/211) · 2026-12-22
-- **morph** · [Extension: screenshot or region capture to image tools](https://github.com/Alex-Fix/morph/pull/210) · 2026-12-22
-- **morph** · [Fix the logo halo on dark themes](https://github.com/Alex-Fix/morph/pull/209) · 2026-12-22
-- **morph** · [Add the ui-reviewer subagent](https://github.com/Alex-Fix/morph/pull/192) · 2026-12-22
-- **morph** · [Extension: dev build for a LAN dev site, zip packaging and CI artifacts](https://github.com/Alex-Fix/morph/pull/191) · 2026-12-22
+- **morph** · [Fix the Python, Subtitles and Background remover UI review findings](https://github.com/Alex-Fix/morph/pull/247) · 2026-12-23
+- **morph** · [Extension: Chrome Web Store submission material](https://github.com/Alex-Fix/morph/pull/243) · 2026-12-23
+- **morph** · [Fix 320 px and long-language layout, JSON status](https://github.com/Alex-Fix/morph/pull/244) · 2026-12-23
+- **morph** · [German: use "Sie" everywhere](https://github.com/Alex-Fix/morph/pull/242) · 2026-12-23
+- **morph** · [Search understands everyday jobs](https://github.com/Alex-Fix/morph/pull/241) · 2026-12-23
 - **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
