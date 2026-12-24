@@ -69,11 +69,11 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [Fix the Python, Subtitles and Background remover UI review findings](https://github.com/Alex-Fix/morph/pull/247) · 2026-12-23
-- **morph** · [Extension: Chrome Web Store submission material](https://github.com/Alex-Fix/morph/pull/243) · 2026-12-23
-- **morph** · [Fix 320 px and long-language layout, JSON status](https://github.com/Alex-Fix/morph/pull/244) · 2026-12-23
-- **morph** · [German: use "Sie" everywhere](https://github.com/Alex-Fix/morph/pull/242) · 2026-12-23
-- **morph** · [Search understands everyday jobs](https://github.com/Alex-Fix/morph/pull/241) · 2026-12-23
+- **morph** · [PDF form fill: letters beyond Western European](https://github.com/Alex-Fix/morph/pull/270) · 2026-12-24
+- **morph** · [One drop zone for the remaining file tools (#229, PR 2 of 2)](https://github.com/Alex-Fix/morph/pull/269) · 2026-12-24
+- **morph** · [Drop zone: do not cancel mouse presses on the page](https://github.com/Alex-Fix/morph/pull/268) · 2026-12-24
+- **morph** · [Stats: send only known file extensions](https://github.com/Alex-Fix/morph/pull/266) · 2026-12-24
+- **morph** · [Image tools: one drop zone, and a bad file keeps the good one (#229, PR 1 of 2)](https://github.com/Alex-Fix/morph/pull/265) · 2026-12-24
 - **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
