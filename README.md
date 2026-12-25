@@ -69,11 +69,11 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [PDF form fill: letters beyond Western European](https://github.com/Alex-Fix/morph/pull/270) · 2026-12-24
-- **morph** · [One drop zone for the remaining file tools (#229, PR 2 of 2)](https://github.com/Alex-Fix/morph/pull/269) · 2026-12-24
-- **morph** · [Drop zone: do not cancel mouse presses on the page](https://github.com/Alex-Fix/morph/pull/268) · 2026-12-24
-- **morph** · [Stats: send only known file extensions](https://github.com/Alex-Fix/morph/pull/266) · 2026-12-24
-- **morph** · [Image tools: one drop zone, and a bad file keeps the good one (#229, PR 1 of 2)](https://github.com/Alex-Fix/morph/pull/265) · 2026-12-24
+- **morph** · [UI polish from the audit](https://github.com/Alex-Fix/morph/pull/279) · 2026-12-24
+- **morph** · [Get the extension: turn the listing link on](https://github.com/Alex-Fix/morph/pull/278) · 2026-12-24
+- **morph** · [C# tool: accept a second policy proof so it can start where Safari reports no violation](https://github.com/Alex-Fix/morph/pull/280) · 2026-12-24
+- **morph** · [Source code of the GPL, LGPL and MPL packages in the container images (#256, part 2 of 2)](https://github.com/Alex-Fix/morph/pull/277) · 2026-12-24
+- **morph** · [Data format Help: no file button to choose](https://github.com/Alex-Fix/morph/pull/275) · 2026-12-24
 - **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
