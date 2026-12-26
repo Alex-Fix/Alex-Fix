@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alex-papish"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alex%20Papish-0A66C2?logo=linkedin&logoColor=white"></a>
   <a href="https://morph.alexfix.dev"><img alt="Morph" src="https://img.shields.io/badge/Open-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/mhjaaekinpgomcahnpajockmnbookajk"><img alt="Morph on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
   <a href="https://chromewebstore.google.com/detail/drift/oggklijkemjdmchnglnfodcbicpjcmdn"><img alt="drift on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-drift-4285F4?logo=googlechrome&logoColor=white"></a>
 </p>
 
@@ -40,8 +41,8 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Alex-Fix/morph">🔁 Morph</a></h3>
-      A browser toolbox: convert, edit and inspect files <b>on your own device</b>. Nothing you open is uploaded. Installable, works offline, 30+ tools (PDF, images, audio and video, spreadsheets, SQLite, subtitles, OCR and more).<br><br>
-      <a href="https://morph.alexfix.dev">Live site</a> · Angular · .NET<br><br>
+      A browser toolbox: convert, edit and inspect files <b>on your own device</b>. Nothing you open is uploaded. Installable, works offline, 30+ tools (PDF, images, audio and video, spreadsheets, SQLite, subtitles, OCR and more). New: turn a piano recording into sheet music and play it back while you follow the notes. A Chromium extension opens selected text or an image in the right tool.<br><br>
+      <a href="https://morph.alexfix.dev">Live site</a> · <a href="https://chromewebstore.google.com/detail/mhjaaekinpgomcahnpajockmnbookajk">Get the extension from the Chrome Web Store</a> · Angular · .NET<br><br>
       <a href="https://morph.alexfix.dev"><img alt="Morph: the tool list" src="assets/morph.png" width="100%"></a>
     </td>
     <td width="50%" valign="top">
