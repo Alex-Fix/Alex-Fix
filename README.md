@@ -70,11 +70,11 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [Audio: sheet music view that follows playback](https://github.com/Alex-Fix/morph/pull/291) · 2026-12-26
-- **morph** · [Audio: play the notes on a piano, from any bar](https://github.com/Alex-Fix/morph/pull/289) · 2026-12-26
-- **morph** · [Audio: accurate piano transcription with PDF sheet music](https://github.com/Alex-Fix/morph/pull/288) · 2026-12-25
-- **morph** · [Audio: turn a melody into notes, MIDI and sheet music](https://github.com/Alex-Fix/morph/pull/285) · 2026-12-25
-- **morph** · [Extension: keep content in the side panel and fix menu defects](https://github.com/Alex-Fix/morph/pull/283) · 2026-12-25
+- **morph** · [Deps: Bump xunit.runner.visualstudio from 3.1.5 to 4.0.2](https://github.com/Alex-Fix/morph/pull/303) · 2026-12-27
+- **morph** · [Deps: Bump Microsoft.NET.Test.Sdk from 17.14.1 to 18.13.0](https://github.com/Alex-Fix/morph/pull/302) · 2026-12-27
+- **morph** · [Deps: Bump typescript-eslint from 8.76.0 to 8.77.0 in /extension in the extension-minor group](https://github.com/Alex-Fix/morph/pull/295) · 2026-12-27
+- **morph** · [Deps: Bump the actions group with 9 updates](https://github.com/Alex-Fix/morph/pull/296) · 2026-12-27
+- **morph** · [Deps: Bump nginx/nginx-unprivileged from 1.30-alpine-slim to 1.31-alpine-slim in /web](https://github.com/Alex-Fix/morph/pull/294) · 2026-12-27
 - **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
