@@ -70,11 +70,11 @@
 ## 🛰️ Recently shipped
 
 <!-- shipped:start -->
-- **morph** · [Google results: larger icon, offer a language instead of redirecting](https://github.com/Alex-Fix/morph/pull/313) · 2026-12-28
-- **morph** · [Search: instant answers for unit conversions, lazy-loaded start code](https://github.com/Alex-Fix/morph/pull/312) · 2026-12-27
-- **morph** · [Ctrl+K: accept files and pasted text](https://github.com/Alex-Fix/morph/pull/311) · 2026-12-27
-- **morph** · [Search and home: a faster way to the right action](https://github.com/Alex-Fix/morph/pull/310) · 2026-12-27
-- **morph** · [Deps: Bump xunit.runner.visualstudio from 3.1.5 to 4.0.2](https://github.com/Alex-Fix/morph/pull/303) · 2026-12-27
+- **morph** · [Tests: open-page spec no longer depends on spec order](https://github.com/Alex-Fix/morph/pull/327) · 2026-12-29
+- **morph** · [Extension 0.2.0](https://github.com/Alex-Fix/morph/pull/326) · 2026-12-29
+- **morph** · [Extension: welcome page after the first install](https://github.com/Alex-Fix/morph/pull/323) · 2026-12-29
+- **morph** · [Extension: unit answers, and paste into the popup](https://github.com/Alex-Fix/morph/pull/321) · 2026-12-29
+- **morph** · [Extension: search that finds jobs, actions and your language](https://github.com/Alex-Fix/morph/pull/320) · 2026-12-29
 - **drift** · [Docs: drift is in the Chrome Web Store](https://github.com/Alex-Fix/drift/pull/31) · 2026-12-21
 - **drift** · [Localisation: extension and installers (en, uk, de, es, fr, pl)](https://github.com/Alex-Fix/drift/pull/30) · 2026-12-19
 - **drift** · [Release 1.1.0-beta.1](https://github.com/Alex-Fix/drift/pull/27) · 2026-12-19
