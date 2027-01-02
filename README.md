@@ -1,11 +1,13 @@
 <h1 align="center">Hi, I'm Alex 👋</h1>
 
 <p align="center">
-  <b>Alex (Oleksandr) Papish</b> · software developer<br>
-  I build privacy-first tools that run on your own device or your own server.
+  <b>Alex (Oleksandr) Papish</b><br>
+  Software Engineer | Agentic Development · .NET · Angular · DevOps | Laboratory Automation<br>
+  <i>From design to deployment.</i>
 </p>
 
 <p align="center">
+  <a href="https://alexfix.dev"><img alt="Portfolio: alexfix.dev" src="https://img.shields.io/badge/Portfolio-alexfix.dev-111111?logo=safari&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/alex-papish"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alex%20Papish-0A66C2?logo=linkedin&logoColor=white"></a>
   <a href="https://morph.alexfix.dev"><img alt="Morph" src="https://img.shields.io/badge/Open-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
   <a href="https://chromewebstore.google.com/detail/mhjaaekinpgomcahnpajockmnbookajk"><img alt="Morph on the Chrome Web Store" src="https://img.shields.io/badge/Chrome%20Web%20Store-Morph-0f766e?logo=googlechrome&logoColor=white"></a>
@@ -13,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img alt="Stack: C#, .NET, JavaScript, TypeScript, PHP, C, C++, HTML, CSS, Angular, Vue, Bootstrap, jQuery, Git, MySQL, MongoDB, PostgreSQL, Azure, AWS, Docker, Kubernetes, Python" src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,php,c,cpp,html,css,angular,vue,bootstrap,jquery,git,mysql,mongodb,postgres,azure,aws,docker,kubernetes,python&perline=11">
+  <img alt="Stack: C#, .NET, JavaScript, TypeScript, PHP, C, C++, HTML, CSS, Angular, Vue, Bootstrap, jQuery, Git, MySQL, MongoDB, PostgreSQL, Azure, AWS, Docker, Kubernetes, Terraform, Ansible, Python" src="https://skillicons.dev/icons?i=cs,dotnet,js,ts,php,c,cpp,html,css,angular,vue,bootstrap,jquery,git,mysql,mongodb,postgres,azure,aws,docker,kubernetes,terraform,ansible,python&perline=12">
 </p>
 
 <p align="center">
@@ -24,6 +26,24 @@
 </p>
 
 ---
+
+## 👋 About
+
+I design and build software that people rely on every day, currently laboratory automation for the pharmaceutical industry at Labman Automation, where I help shape the team’s technical direction.
+
+Over six years I have built Bluetooth timing for races of around 250 athletes, scaled an online shop to 100,000 products, and created a product sync from scratch that covers 50,000+ items in four countries.
+
+I enjoy software design: clear systems, and shared libraries that let a team move faster. I ran DevOps on every previous project, and I now develop with teams of AI agents. In my own time I build privacy-first tools that keep your data on your own device or server.
+
+## 💼 Experience
+
+**Software Engineer** · Labman Automation Ltd · Dec 2025 to now<br>
+Developing laboratory automation software for the pharmaceutical industry.
+
+**Junior → Senior Software Engineer** · Qualified Consulting · Oct 2020 to Dec 2025<br>
+From Junior .NET Developer to Senior Software Engineer, with DevOps responsibility on all projects.
+
+**BSc, Computer Engineering** · Lviv Polytechnic National University · 2018 to 2022
 
 ## 📊 GitHub stats
 
@@ -88,18 +108,28 @@
 
 ## 🧠 Skills
 
-- **Foundations:** computer logic, electronics and circuitry, mathematics and physics
-- **Languages:** C#, JavaScript, TypeScript, PHP, C/C++, Assembly, VHDL
-- **.NET:** ASP.NET Core, ASP.NET MVC, Entity Framework (and Core), WPF, WinForms, Xamarin, MAUI, microservices
-- **Web:** Angular, AngularJS, Vue.js, Material, Bootstrap, jQuery, HTML5/CSS3
-- **Data and cloud:** MSSQL, MySQL, MongoDB, Microsoft Azure, AWS, Docker, Kubernetes, Git
-- **Spoken:** Ukrainian (native), English (upper intermediate)
+- **Agentic development:** teams of AI coding agents (Claude Code), with specialised roles, reusable skills, review and merge gates
+- **.NET:** C#, ASP.NET Core, MVC, EF Core, Identity
+- **Architecture:** microservices, CQRS, Vertical Slice, Clean Architecture, Domain-Driven Design
+- **Angular**
+- **DevOps:** Docker, Kubernetes, CI/CD (GitHub Actions, Azure DevOps), Terraform, Ansible, Helm, GitOps, Rancher, kops, kubeadm, Linux, nginx, Git, Proxmox, Cloudflare
+- **Cloud:** AWS (EC2, S3, RDS, SQS); Azure (App Service, Functions, WebJobs, Service Bus, AI Search, Blob Storage)
+- **.NET libraries:** Dapper, MediatR, AutoMapper, OpenAPI, Native AOT, xUnit, Hangfire, Serilog
+- **Integration:** REST, SOAP, gRPC, SignalR, WebSockets, MQTT, TCP, RabbitMQ, OAuth2, Stripe, LiqPay, email
+- **Data:** MSSQL, Azure SQL, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Elasticsearch, MinIO
+- **Observability:** OpenTelemetry, Prometheus, Grafana, Application Insights, Kibana
+- **Languages:** TypeScript, JavaScript, SQL, PHP, Python, C, C++
+- **Web:** Vue, AngularJS, jQuery, Bootstrap, HTML, CSS, PWA, Web Workers, Chrome extensions, Vitest, Playwright, WordPress, nopCommerce
+- **Desktop, mobile, industrial:** WPF, WinForms, .NET MAUI, Xamarin, PLC, Bluetooth, LoRa
+- **University:** C, C++, MATLAB, VHDL
+- **Spoken:** Ukrainian, English
 
 ## 🛠️ What I like working on
 
 - Software that keeps your data with you: local-first apps, end-to-end encryption, self-hosting
 - Web apps and browser extensions, .NET back ends, small Python helpers
-- A home Kubernetes lab, tests and CI that catch problems early
+- A homelab: a three-node Proxmox cluster on old laptops, managed with Terraform, Ansible and GitOps
+- Tests and CI that catch problems early
 
 ## 📫 Say hello
 
